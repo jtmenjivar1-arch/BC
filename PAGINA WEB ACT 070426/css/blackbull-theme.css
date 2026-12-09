@@ -664,3 +664,198 @@
   .bc-editorial.christmas-theme .promo-track{height:auto!important;padding:7px 16px!important;}
 }
 /* END BLACKCAT CHRISTMAS CANDY */
+
+/* BLACKCAT WHITE CHRISTMAS — light seasonal presentation only. */
+.bc-editorial.christmas-theme.christmas-white{
+ color-scheme:light;
+ --paper:#fff;--ink:#202520;--red:#a52237;--acid:#c4a36d;--sage:#164a36;--lilac:#f5f5f2;
+ --bg:#fff;--bg-soft:#f6f7f5;--panel:#fff;--line:#dce2dc;
+ --text:#202520;--muted:#535c54;--muted-soft:#667068;--accent:#a52237;--accent-2:#842035;
+ --bc-red:#a52237;--bc-pine:#164a36;--bc-frost:#fff;--bc-season-gold:#8a6733;
+ background:#fff!important;color:#202520!important;
+}
+.bc-editorial.christmas-white .brand-intro{
+ background:radial-gradient(ellipse at 50% 50%,#fff 15%,#f7f8f5 100%)!important;color:#17251c!important;
+}
+.bc-editorial.christmas-white .brand-intro strong{color:#17251c!important;text-shadow:none;}
+.bc-editorial.christmas-white .brand-intro .intro-season{color:#a52237;}
+.bc-editorial.christmas-white .brand-intro::before{
+ background-image:radial-gradient(circle,#b3c7b6 0 1px,transparent 1.8px),radial-gradient(circle,#d4d9d2 0 1.5px,transparent 2.2px);
+ background-size:83px 97px,139px 163px;
+}
+.bc-editorial.christmas-white .brand-intro i{background:var(--bc-candy);box-shadow:0 0 0 1px #d7b5b7;}
+.bc-editorial.christmas-white .topbar{
+ background:#fff!important;color:#202520!important;border-color:#dce2dc!important;
+ box-shadow:0 3px 15px rgba(22,74,54,.07)!important;
+}
+.bc-editorial.christmas-white .topbar .brand-copy strong,
+.bc-editorial.christmas-white .nav-links a{color:#17251c!important;}
+.bc-editorial.christmas-white .topbar .brand-copy small{color:#535c54!important;}
+.bc-editorial.christmas-white .topbar .brand-mark{background:#171717!important;border-color:#171717!important;}
+.bc-editorial.christmas-white .topbar .cart-btn,
+.bc-editorial.christmas-white .mobile-menu-btn{background:#fff!important;color:#164a36!important;border:1px solid #cbd7cf!important;}
+.bc-editorial.christmas-white .topbar .cart-btn .social-ico{background-color:#164a36!important;}
+.bc-editorial.christmas-white .hero,
+.bc-editorial.christmas-white .hero .hero-slide,
+.bc-editorial.christmas-white .hero-slider,
+.bc-editorial.christmas-white .campaign-navigation{
+ background:#fff!important;color:#202520!important;
+}
+.bc-editorial.christmas-white .campaign-violet,
+.bc-editorial.christmas-white .campaign-ice,
+.bc-editorial.christmas-white .campaign-orchid{
+ --campaign-bg:#fff!important;--campaign-accent:#a52237!important;background:#fff!important;color:#202520!important;
+}
+.bc-editorial.christmas-white .campaign-photo{background:#f1f2ef!important;}
+.bc-editorial.christmas-white .campaign-copy{background:#fff!important;}
+.bc-editorial.christmas-white .campaign-copy,
+.bc-editorial.christmas-white .campaign-copy h2,
+.bc-editorial.christmas-white .campaign-copy .campaign-price,
+.bc-editorial.christmas-white .campaign-copy .campaign-offer,
+.bc-editorial.christmas-white .campaign-copy .campaign-offer *{color:#202520!important;}
+.bc-editorial.christmas-white .campaign-copy .campaign-kicker,
+.bc-editorial.christmas-white .campaign-copy .campaign-catalog,
+.bc-editorial.christmas-white .campaign-copy .campaign-price small{color:#164a36!important;}
+.bc-editorial.christmas-white .campaign-copy .campaign-material{color:#535c54!important;}
+.bc-editorial.christmas-white .campaign-cta,
+.bc-editorial.christmas-white .campaign-cta span{color:#fff!important;}
+.bc-editorial.christmas-white .hero .hero-nav,
+.bc-editorial.christmas-white .hero .hero-dot{
+ background:#fff!important;color:#164a36!important;border:1px solid #cbd7cf!important;
+}
+.bc-editorial.christmas-white .hero .hero-dot.active{background:#a52237!important;color:#fff!important;border-color:#a52237!important;}
+.bc-editorial.christmas-white .box-section{
+ background:#f5f8f4!important;color:#202520!important;border-bottom-color:#dce2dc!important;
+}
+.bc-editorial.christmas-white .box-selector-row .eyebrow,
+.bc-editorial.christmas-white .eyebrow{color:#a52237!important;border-color:#d7c3c6!important;}
+.bc-editorial.christmas-white .box-selector-row p,
+.bc-editorial.christmas-white .box-selector-row>small{color:#3d473e!important;}
+.bc-editorial.christmas-white .box-compact-options button{
+ background:#fff!important;color:#164a36!important;border-color:#bccdc0!important;
+}
+.bc-editorial.christmas-white .box-compact-options button[aria-pressed=true]{background:#a52237!important;color:#fff!important;border-color:#a52237!important;}
+.bc-editorial.christmas-white #categorias,
+.bc-editorial.christmas-white #lineas-especiales,
+.bc-editorial.christmas-white #catalogo,
+.bc-editorial.christmas-white .product-line-section,
+.bc-editorial.christmas-white .how-section,
+.bc-editorial.christmas-white .search-band{background:#fff!important;color:#202520!important;}
+.bc-editorial.christmas-white #categorias .eyebrow{color:#a52237!important;}
+.bc-editorial.christmas-white .section .title,
+.bc-editorial.christmas-white .section-head{color:#202520!important;}
+.bc-editorial.christmas-white .special-grid .special-card,
+.bc-editorial.christmas-white .special-grid .special-card:first-child,
+.bc-editorial.christmas-white .special-grid .special-card:nth-child(2){
+ background:#fff!important;color:#202520!important;border-color:#dce2dc!important;
+ box-shadow:inset 0 3px 0 #164a36!important;
+}
+.bc-editorial.christmas-white .special-grid .special-card:nth-child(2){box-shadow:inset 0 3px 0 #a52237!important;}
+.bc-editorial.christmas-white .special-card strong{color:#202520!important;}
+.bc-editorial.christmas-white .special-card .special-kicker,
+.bc-editorial.christmas-white .special-card small{color:#535c54!important;}
+.bc-editorial.christmas-white .search-panel,
+.bc-editorial.christmas-white .catalog-search,
+.bc-editorial.christmas-white .catalog-search input{
+ background:#f6f8f5!important;color:#202520!important;border-color:#dce2dc!important;
+}
+.bc-editorial.christmas-white .catalog-search input::placeholder{color:#667068!important;}
+.bc-editorial.christmas-white .series-arrow,
+.bc-editorial.christmas-white .series-clear,
+.bc-editorial.christmas-white .filter,
+.bc-editorial.christmas-white .filters button{
+ background:#fff!important;color:#164a36!important;border:1px solid #cbd7cf!important;
+}
+.bc-editorial.christmas-white .filter.active,
+.bc-editorial.christmas-white .filters button.active{background:#a52237!important;color:#fff!important;border-color:#a52237!important;}
+.bc-editorial.christmas-white .shirt-grid{background:#e1e6df!important;}
+.bc-editorial.christmas-white .shirt-grid .shirt-card{
+ background:#fff!important;border-color:#dce2dc!important;box-shadow:none!important;
+}
+.bc-editorial.christmas-white .shirt-grid .shirt-card:hover,
+.bc-editorial.christmas-white .shirt-grid .shirt-card:focus-within{border-color:#164a36!important;}
+.bc-editorial.christmas-white .shirt-grid .shirt-media,
+.bc-editorial.christmas-white .shirt-grid .shirt-media img{background:#f4f5f3!important;}
+.bc-editorial.christmas-white .shirt-grid .shirt-body,
+.bc-editorial.christmas-white .shirt-grid .shirt-body h3,
+.bc-editorial.christmas-white .shirt-grid .card-commerce strong{color:#202520!important;background:#fff!important;}
+.bc-editorial.christmas-white .shirt-grid .shirt-body p,
+.bc-editorial.christmas-white .shirt-grid .mini-badge{color:#535c54!important;}
+.bc-editorial.christmas-white .shirt-grid .shirt-badge{background:#a52237!important;color:#fff!important;}
+.bc-editorial.christmas-white .btn-card.primary,
+.bc-editorial.christmas-white .product-card-actions-v12 .btn-card.primary{background:#a52237!important;color:#fff!important;border-color:#a52237!important;}
+.bc-editorial.christmas-white .btn-card.ghost,
+.bc-editorial.christmas-white .product-card-actions-v12 .btn-card.ghost{background:#eaf2eb!important;color:#164a36!important;border-color:#c0d4c3!important;}
+.bc-editorial.christmas-white .how-card,
+.bc-editorial.christmas-white .line-card,
+.bc-editorial.christmas-white .box-offer{background:#fff!important;color:#202520!important;border-color:#dce2dc!important;}
+.bc-editorial.christmas-white .how-card strong,
+.bc-editorial.christmas-white .line-card h3{color:#202520!important;}
+.bc-editorial.christmas-white .how-card p,
+.bc-editorial.christmas-white .line-card p{color:#535c54!important;}
+.bc-editorial.christmas-white .how-card>span{background:#164a36!important;color:#fff!important;}
+.bc-editorial.christmas-white .box-builder,
+.bc-editorial.christmas-white .box-complete,
+.bc-editorial.christmas-white .box-selected,
+.bc-editorial.christmas-white .box-cart-pending,
+.bc-editorial.christmas-white .box-slot{background:#f5f8f4!important;color:#202520!important;border-color:#cbd7cf!important;}
+.bc-editorial.christmas-white .box-progress-heading span,
+.bc-editorial.christmas-white .box-builder p,
+.bc-editorial.christmas-white .box-builder small,
+.bc-editorial.christmas-white .box-terms,
+.bc-editorial.christmas-white .box-cart-details,
+.bc-editorial.christmas-white .box-selected small{color:#535c54!important;}
+.bc-editorial.christmas-white .box-builder button,
+.bc-editorial.christmas-white .box-slot select,
+.bc-editorial.christmas-white [data-cart-edit-box]{background:#fff!important;color:#164a36!important;border-color:#cbd7cf!important;}
+.bc-editorial.christmas-white .box-builder progress,
+.bc-editorial.christmas-white .box-builder progress::-webkit-progress-bar{background:#dce2dc!important;accent-color:#164a36;}
+.bc-editorial.christmas-white .box-builder progress::-webkit-progress-value{background:#164a36!important;}
+.bc-editorial.christmas-white .box-builder progress::-moz-progress-bar{background:#164a36!important;}
+.bc-editorial.christmas-white .box-complete button,
+.bc-editorial.christmas-white .box-cart-pending button{background:#164a36!important;color:#fff!important;border-color:#164a36!important;}
+.bc-editorial.christmas-white .site-footer{background:#f5f8f4!important;color:#202520!important;}
+.bc-editorial.christmas-white .site-footer h2,
+.bc-editorial.christmas-white .site-footer a{color:#164a36!important;}
+.bc-editorial.christmas-white .site-footer p,
+.bc-editorial.christmas-white .footer-bottom small{color:#535c54!important;}
+.bc-editorial.christmas-white .footer-bottom{border-color:#dce2dc!important;}
+.bc-editorial.christmas-white .footer-socials .social-ico,
+.bc-editorial.christmas-white .drawer-socials .social-ico{background-color:#164a36!important;color:#164a36!important;}
+.bc-editorial.christmas-white .bottom-app-nav,
+.bc-editorial.christmas-white .mobile-drawer,
+.bc-editorial.christmas-white .cart-panel,
+.bc-editorial.christmas-white .cart-footer,
+.bc-editorial.christmas-white .modal-panel{background:#fff!important;color:#202520!important;border-color:#dce2dc!important;}
+.bc-editorial.christmas-white .bottom-app-nav{box-shadow:0 8px 35px rgba(22,74,54,.14)!important;}
+.bc-editorial.christmas-white .bottom-app-nav a,
+.bc-editorial.christmas-white .bottom-app-nav button,
+.bc-editorial.christmas-white .drawer-links a{color:#164a36!important;}
+.bc-editorial.christmas-white .bottom-app-nav .nav-ico{background-color:#164a36!important;}
+.bc-editorial.christmas-white .cart-head,
+.bc-editorial.christmas-white .cart-line,
+.bc-editorial.christmas-white .cart-total,
+.bc-editorial.christmas-white .cart-line-price,
+.bc-editorial.christmas-white .modal-title,
+.bc-editorial.christmas-white .modal-price-line,
+.bc-editorial.christmas-white .option-group label,
+.bc-editorial.christmas-white .qty-value{color:#202520!important;}
+.bc-editorial.christmas-white .modal-sub,
+.bc-editorial.christmas-white .modal-price-line span{color:#535c54!important;}
+.bc-editorial.christmas-white .modal-media{background:#f4f5f3!important;border-color:#dce2dc!important;}
+.bc-editorial.christmas-white .modal-close,
+.bc-editorial.christmas-white #cartClose,
+.bc-editorial.christmas-white .qty-btn,
+.bc-editorial.christmas-white .choices:not(.colors) .choice:not(.active):not([disabled]){
+ background:#fff!important;color:#164a36!important;border:1px solid #cbd7cf!important;
+}
+.bc-editorial.christmas-white .colors .choice.active{border-color:#164a36!important;box-shadow:0 0 0 2px #bdd1c1!important;}
+.bc-editorial.christmas-white .modal-panel input,
+.bc-editorial.christmas-white .cart-panel input,
+.bc-editorial.christmas-white .cart-panel select,
+.bc-editorial.christmas-white .cart-panel textarea{
+ background:#fff!important;color:#202520!important;border-color:#cbd7cf!important;
+}
+.bc-editorial.christmas-white .btn:disabled{opacity:.55;}
+.bc-editorial.christmas-white :focus-visible{outline-color:#a52237;}
+/* End WHITE CHRISTMAS */
