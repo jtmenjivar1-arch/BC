@@ -502,3 +502,165 @@
   .bc-editorial.christmas-theme .promo-ticker::after{display:none;}
 }
 /* END BLACKCAT CHRISTMAS 2026 */
+
+/* BLACKCAT CHRISTMAS CANDY — stronger festive storefront palette.
+   All overrides scoped to christmas-theme; no commerce or layout changes. */
+.bc-editorial.christmas-theme{
+  --bc-red:#9f2437;--bc-red-bright:#c33b4e;--bc-pine:#164a36;
+  --bc-pine-light:#276b4d;--bc-frost:#fff8ef;--bc-season-gold:#d8bd84;
+  --bc-candy:repeating-linear-gradient(125deg,#bd263d 0 9px,#fff8ef 9px 17px);
+  --paper:#090e0c;--ink:#fff8ef;--red:#b63246;--acid:#d8bd84;
+  --sage:#164a36;--lilac:#29171b;--accent:#b63246;--accent-2:#8d2133;
+  --bg:#090e0c;--bg-soft:#111914;--panel:#141b17;
+  --line:rgba(216,189,132,.19);--text:#fff8ef;--muted:#d1c9bd;
+  background:linear-gradient(145deg,#0b1610,#100d10 52%,#090e0c)!important;
+}
+.bc-editorial.christmas-theme .promo-ticker{
+  background:linear-gradient(90deg,#701426,#a8273b 48%,#701426)!important;
+  border:0!important;
+  box-shadow:inset 0 4px 0 #fff8ef,inset 0 -4px 0 #fff8ef!important;
+  height:38px!important;
+}
+.bc-editorial.christmas-theme .promo-ticker::before,
+.bc-editorial.christmas-theme .promo-ticker::after{
+  content:"";position:absolute;left:0;right:0;top:0;height:4px;
+  background:var(--bc-candy);transform:none;opacity:1;display:block;z-index:3;pointer-events:none;
+}
+.bc-editorial.christmas-theme .promo-ticker::after{top:auto;bottom:0;}
+.bc-editorial.christmas-theme .promo-track{
+  padding:0 16px!important;height:30px!important;min-height:30px!important;
+}
+.bc-editorial.christmas-theme .promo-track span:nth-child(n){
+  color:#fff8ef!important;text-shadow:none;opacity:1;
+}
+.bc-editorial.christmas-theme .promo-track span:nth-child(2),
+.bc-editorial.christmas-theme .promo-track span:nth-child(6){color:#fff3c9!important;font-weight:900!important;}
+.christmas-theme .brand-intro{
+  background:radial-gradient(ellipse at 50% 45%,rgba(159,36,55,.30),transparent 52%),linear-gradient(150deg,#0b2016,#090e0c 56%,#230e14)!important;
+}
+.christmas-theme .brand-intro strong{text-shadow:0 0 24px rgba(195,59,78,.38);}
+.christmas-theme .brand-intro i{
+  width:148px;height:7px;border-radius:99px;background:var(--bc-candy);
+  box-shadow:0 0 12px rgba(255,248,239,.22);
+}
+.christmas-theme .brand-intro::after{
+  height:34px;
+  background:radial-gradient(ellipse at 50% 4px,#f6d99a 0 2px,rgba(246,217,154,.22) 3px,transparent 14px) 0 0/38px 30px repeat-x,
+  radial-gradient(ellipse at 50% 6px,#b63246 0 2px,rgba(182,50,70,.25) 3px,transparent 14px) 19px 0/38px 30px repeat-x;
+}
+.christmas-theme .brand-intro strong::after{
+  content:"";position:absolute;right:-10px;top:-13px;width:27px;height:34px;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 46'%3E%3Cpath d='M12 41V13a9 9 0 0 1 18 0v4' fill='none' stroke='%23fff8ef' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M12 41V13a9 9 0 0 1 18 0v4' fill='none' stroke='%23c52e43' stroke-width='8' stroke-dasharray='5 6'/%3E%3C/svg%3E") center/contain no-repeat;
+  transform:rotate(23deg);
+}
+.bc-editorial.christmas-theme .topbar{
+  background:linear-gradient(90deg,#0d2117,#111a15 55%,#1c1114)!important;
+  border-color:#33503c!important;
+}
+.bc-editorial.christmas-theme .topbar .brand-mark,
+.bc-editorial.christmas-theme .topbar .cart-btn{background:#111914!important;border-color:#365241!important;}
+.bc-editorial.christmas-theme .topbar .wa-pill{
+  background:#164a36!important;border-color:#397457!important;color:#fff8ef!important;
+}
+.bc-editorial.christmas-theme .topbar .cart-count,
+.bc-editorial.christmas-theme .bottom-app-nav b{background:#a8273b!important;}
+.bc-editorial.christmas-theme .hero,
+.bc-editorial.christmas-theme .hero .hero-slide{background:#0a120e!important;}
+.bc-editorial.christmas-theme .campaign-violet,
+.bc-editorial.christmas-theme .campaign-ice,
+.bc-editorial.christmas-theme .campaign-orchid{
+  --campaign-bg:#0d1b13!important;--campaign-accent:#d8bd84!important;
+  background:linear-gradient(140deg,#152b1e,#0b130f 54%,#291318)!important;
+}
+.bc-editorial.christmas-theme .campaign-copy{
+  background:linear-gradient(145deg,rgba(20,50,34,.43),rgba(112,20,38,.12))!important;
+}
+.bc-editorial.christmas-theme .campaign-copy .campaign-kicker,
+.bc-editorial.christmas-theme .campaign-copy .campaign-catalog,
+.bc-editorial.christmas-theme .campaign-copy .campaign-price small{color:#e7c991!important;}
+.bc-editorial.christmas-theme .campaign-cta{
+  background:#9f2437!important;border-color:#ce5665!important;color:#fff8ef!important;
+  box-shadow:inset 0 1px 0 rgba(255,248,239,.22);
+}
+.bc-editorial.christmas-theme .campaign-cta:not(:disabled):hover{background:#b63246!important;}
+.bc-editorial.christmas-theme .hero .hero-dot.active{background:#a8273b!important;color:#fff8ef!important;}
+.bc-editorial.christmas-theme .box-section{
+  background:linear-gradient(100deg,#152f20,#1d432d 50%,#14291e)!important;
+  border-top:3px solid transparent!important;
+  border-image:var(--bc-candy) 1!important;
+  border-bottom:1px solid #42604a!important;
+}
+.bc-editorial.christmas-theme .box-compact-options button{
+  background:#10281b!important;border-color:#50735b!important;color:#fff8ef!important;
+}
+.bc-editorial.christmas-theme .box-compact-options button[aria-pressed=true]{
+  background:#9f2437!important;border-color:#ce5665!important;
+}
+.bc-editorial.christmas-theme #categorias{background:#0d1912!important;}
+.bc-editorial.christmas-theme #lineas-especiales,
+.bc-editorial.christmas-theme #catalogo,
+.bc-editorial.christmas-theme .how-section,
+.bc-editorial.christmas-theme .search-band,
+.bc-editorial.christmas-theme .product-line-section{
+  background:#0b130f!important;color:#fff8ef!important;
+}
+.bc-editorial.christmas-theme .eyebrow{color:#e7c991!important;}
+.bc-editorial.christmas-theme .special-grid .special-card,
+.bc-editorial.christmas-theme .special-grid .special-card:first-child{
+  background:linear-gradient(145deg,#183322,#0e1a13)!important;
+  border-color:#41654a!important;box-shadow:inset 0 3px 0 #bca473!important;
+}
+.bc-editorial.christmas-theme .special-grid .special-card:nth-child(2){
+  background:linear-gradient(145deg,#3b1a21,#180f13)!important;border-color:#773b46!important;
+}
+.bc-editorial.christmas-theme .special-card .special-kicker,
+.bc-editorial.christmas-theme .special-card small{color:#d8cbbc!important;}
+.bc-editorial.christmas-theme .search-panel{
+  background:linear-gradient(135deg,#192b20,#141c16)!important;border-color:#38523d!important;
+}
+.bc-editorial.christmas-theme .catalog-search input{background:#0c1710!important;border-color:#406048!important;}
+.bc-editorial.christmas-theme .shirt-grid{background:#304537!important;}
+.bc-editorial.christmas-theme .shirt-grid .shirt-card{
+  background:#131d16!important;border-color:#365340!important;
+  box-shadow:inset 0 2px 0 #a78554!important;
+}
+.bc-editorial.christmas-theme .shirt-grid .shirt-card:hover,
+.bc-editorial.christmas-theme .shirt-grid .shirt-card:focus-within{
+  border-color:#d8bd84!important;box-shadow:inset 0 2px 0 #d8bd84!important;
+}
+.bc-editorial.christmas-theme .shirt-grid .mini-badge{color:#d1c9bd!important;}
+.bc-editorial.christmas-theme .shirt-grid .shirt-badge{background:#9f2437!important;color:#fff8ef!important;}
+.bc-editorial.christmas-theme .card-hover-action{background:#164a36!important;color:#fff8ef!important;}
+.bc-editorial.christmas-theme .card-hover-action:hover{background:#226145!important;}
+.bc-editorial.christmas-theme .filters button.active{background:#9f2437!important;border-color:#ce5665!important;}
+.bc-editorial.christmas-theme .box-builder{border-color:#406048!important;}
+.bc-editorial.christmas-theme .box-progress-heading span,
+.bc-editorial.christmas-theme .box-builder p,
+.bc-editorial.christmas-theme .box-builder small{color:#d1c9bd!important;}
+.bc-editorial.christmas-theme .box-builder button{border-color:#50735b!important;}
+.bc-editorial.christmas-theme .box-complete{background:#164a36!important;border-color:#397457!important;}
+.bc-editorial.christmas-theme .how-card,
+.bc-editorial.christmas-theme .line-card{background:#15231a!important;border-color:#365340!important;}
+.bc-editorial.christmas-theme .how-card p{color:#d1c9bd!important;}
+.bc-editorial.christmas-theme .site-footer{background:#0a150f!important;border-top:4px solid transparent!important;border-image:var(--bc-candy) 1!important;}
+.bc-editorial.christmas-theme .site-footer p,
+.bc-editorial.christmas-theme .footer-bottom small{color:#c8c4b9!important;}
+.bc-editorial.christmas-theme .footer-bottom{border-top-color:#365340!important;}
+.bc-editorial.christmas-theme .bottom-app-nav,
+.bc-editorial.christmas-theme .mobile-drawer,
+.bc-editorial.christmas-theme .cart-panel,
+.bc-editorial.christmas-theme .modal-panel{background:#111c15!important;border-color:#365340!important;}
+.bc-editorial.christmas-theme .btn-primary:not(:disabled){background:#9f2437!important;color:#fff8ef!important;border-color:#ce5665!important;}
+.bc-editorial.christmas-theme .btn-green:not(:disabled){background:#164a36!important;color:#fff8ef!important;border-color:#397457!important;}
+.bc-editorial.christmas-theme .choices:not(.colors) .choice.active:not([disabled]){background:#9f2437!important;color:#fff8ef!important;border-color:#ce5665!important;}
+.bc-editorial.christmas-theme :focus-visible{outline-color:#e7c991;}
+@media(max-width:760px){
+  .bc-editorial.christmas-theme .promo-ticker{height:34px!important;}
+  .bc-editorial.christmas-theme .promo-track{height:26px!important;min-height:26px!important;}
+  .christmas-theme .brand-intro strong::after{width:21px;height:28px;top:-10px;right:-6px;}
+}
+@media(prefers-reduced-motion:reduce){
+  .bc-editorial.christmas-theme .promo-ticker{height:auto!important;min-height:38px;}
+  .bc-editorial.christmas-theme .promo-track{height:auto!important;padding:7px 16px!important;}
+}
+/* END BLACKCAT CHRISTMAS CANDY */
