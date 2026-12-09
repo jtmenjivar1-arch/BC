@@ -859,3 +859,58 @@
 .bc-editorial.christmas-white .btn:disabled{opacity:.55;}
 .bc-editorial.christmas-white :focus-visible{outline-color:#a52237;}
 /* End WHITE CHRISTMAS */
+
+/* White Christmas: contrast audit and new campaign artwork */
+.bc-editorial.christmas-white #modalPrice,
+.bc-editorial.christmas-white .modal-price-line #modalPrice,
+.bc-editorial.christmas-white .modal-price-line strong,
+.bc-editorial.christmas-white .price-box strong,
+.bc-editorial.christmas-white .cart-total strong,
+.bc-editorial.christmas-white #cartSubtotal,
+.bc-editorial.christmas-white #cartShipping,
+.bc-editorial.christmas-white #cartTotal{
+ color:#17251c!important;-webkit-text-fill-color:#17251c!important;opacity:1!important;visibility:visible!important;
+}
+.bc-editorial.christmas-white #modalPrice{
+ font-size:clamp(1.35rem,4vw,1.8rem)!important;font-weight:900!important;line-height:1.15!important;
+}
+.bc-editorial.christmas-white .modal-price-line{gap:9px!important;align-items:baseline!important;}
+.bc-editorial.christmas-white .modal-price-line span,
+.bc-editorial.christmas-white .price-box span,
+.bc-editorial.christmas-white .cart-total small,
+.bc-editorial.christmas-white .cart-meta,
+.bc-editorial.christmas-white .cart-empty{color:#535c54!important;}
+.bc-editorial.christmas-white .cart-item,
+.bc-editorial.christmas-white .cart-info,
+.bc-editorial.christmas-white .cart-info strong{color:#202520!important;border-color:#dce2dc!important;}
+.bc-editorial.christmas-white .qty-mini button,
+.bc-editorial.christmas-white .cart-remove,
+.bc-editorial.christmas-white .cart-head button{
+ background:#f4f7f3!important;color:#164a36!important;border-color:#cbd7cf!important;
+}
+.bc-editorial.christmas-white .qty-mini span{color:#202520!important;}
+.bc-editorial.christmas-white .modal-panel{box-shadow:0 16px 48px rgba(12,30,20,.2)!important;}
+.bc-editorial.christmas-white .modal-media{box-shadow:none!important;}
+.bc-editorial.christmas-white .modal-actions .btn:not(:disabled){color:#fff!important;}
+.bc-editorial.christmas-white .choices:not(.colors) .choice[disabled]{color:#707771!important;background:#f1f3ef!important;border-color:#dce2dc!important;}
+.bc-editorial.christmas-white .choices:not(.colors) .choice.active:not([disabled]){color:#fff!important;background:#a52237!important;}
+.bc-editorial.christmas-white .hero .hero-main-image{
+ aspect-ratio:1000/850!important;object-fit:contain!important;max-height:650px!important;
+ background:#fafaf7!important;
+}
+.bc-editorial.christmas-white .campaign-photo{background:#fafaf7!important;}
+.bc-editorial.christmas-white .campaign-copy{box-shadow:none!important;}
+.bc-editorial.christmas-white .bottom-app-nav a:hover,
+.bc-editorial.christmas-white .bottom-app-nav button:hover{background:#eef4ee!important;color:#164a36!important;}
+.bc-editorial.christmas-white .box-selected img,
+.bc-editorial.christmas-white .box-slot img,
+.bc-editorial.christmas-white .box-slot-empty{background:#f4f5f3!important;color:#535c54!important;}
+.bc-editorial.christmas-white .box-summary{border-color:#dce2dc!important;}
+.bc-editorial.christmas-white .box-featured{border-color:#a52237!important;}
+@media(max-width:760px){
+ .bc-editorial.christmas-white .hero .hero-main-image{max-height:470px!important;}
+ .bc-editorial.christmas-white .modal-panel{max-height:calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom))!important;}
+ .bc-editorial.christmas-white .modal-media{min-height:0!important;max-height:43dvh!important;}
+ .bc-editorial.christmas-white .modal-media img{object-fit:contain!important;transform:none!important;object-position:center!important;}
+ .bc-editorial.christmas-white .modal-actions{padding-bottom:12px;}
+}
