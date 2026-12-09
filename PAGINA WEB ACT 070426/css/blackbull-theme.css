@@ -134,143 +134,13 @@
 @media(prefers-reduced-motion:reduce){.bc-editorial .hero .hero-slider .hero-slide,.bc-editorial .hero .hero-slider .hero-slide.active{transition:none!important;}}
 
 
-/* BLACKCAT HALLOWEEN LOADER 2026 */
-/* Seasonal loading-screen details only. Easy to remove after Halloween. */
-.brand-intro{
-  overflow:hidden;
-  background:
-    radial-gradient(circle at 50% 48%, rgba(74,39,87,.16), transparent 32%),
-    linear-gradient(180deg,#0a090d 0%,#030304 100%)!important;
-}
-
-/* Subtle spider webs in the upper corners */
-.brand-intro::before,
-.brand-intro::after{
-  content:"";
-  position:absolute;
-  top:-8px;
-  width:190px;
-  height:190px;
-  pointer-events:none;
-  opacity:.22;
-  background:
-    repeating-radial-gradient(
-      circle at 0 0,
-      transparent 0 18px,
-      rgba(205,190,215,.52) 19px 20px
-    ),
-    repeating-conic-gradient(
-      from 0deg at 0 0,
-      rgba(205,190,215,.44) 0deg 1.2deg,
-      transparent 1.2deg 30deg
-    );
-  mask-image:linear-gradient(135deg,#000 0 55%,transparent 82%);
-  -webkit-mask-image:linear-gradient(135deg,#000 0 55%,transparent 82%);
-}
-
-.brand-intro::before{
-  left:-6px;
-}
-
-.brand-intro::after{
-  right:-6px;
-  transform:scaleX(-1);
-}
-
-/* Keep the current BLACKCAT title, adding only the hanging spider */
-.brand-intro strong{
-  position:relative;
-  display:inline-block;
-  text-shadow:0 0 18px rgba(109,70,124,.20);
-  animation:bcHalloweenTitleGlow 2.1s ease-in-out infinite;
-}
-
-/* Thread */
-.brand-intro strong::before{
-  content:"";
-  position:absolute;
-  right:-25px;
-  top:-74px;
-  width:1px;
-  height:76px;
-  background:linear-gradient(
-    180deg,
-    rgba(225,218,230,.10),
-    rgba(225,218,230,.70)
-  );
-  transform-origin:top center;
-  animation:bcSpiderThread 2.35s ease-in-out infinite;
-}
-
-/* Spider */
-.brand-intro strong::after{
-  content:"🕷";
-  position:absolute;
-  right:-38px;
-  top:-2px;
-  width:28px;
-  height:28px;
-  display:grid;
-  place-items:center;
-  font-family:"Segoe UI Emoji","Apple Color Emoji",sans-serif;
-  font-size:24px;
-  line-height:1;
-  filter:grayscale(1) brightness(1.35);
-  transform-origin:50% -72px;
-  animation:bcSpiderSwing 2.35s ease-in-out infinite;
-}
-
-@keyframes bcSpiderSwing{
-  0%,100%{transform:rotate(-8deg) translateY(0)}
-  50%{transform:rotate(8deg) translateY(4px)}
-}
-
-@keyframes bcSpiderThread{
-  0%,100%{transform:rotate(-2deg)}
-  50%{transform:rotate(2deg)}
-}
-
-@keyframes bcHalloweenTitleGlow{
-  0%,100%{text-shadow:0 0 10px rgba(109,70,124,.16)}
-  50%{text-shadow:0 0 22px rgba(109,70,124,.38)}
-}
-
-@media(max-width:760px){
-  .brand-intro::before,
-  .brand-intro::after{
-    width:130px;
-    height:130px;
-    opacity:.18;
-  }
-
-  .brand-intro strong::before{
-    right:-18px;
-    top:-58px;
-    height:60px;
-  }
-
-  .brand-intro strong::after{
-    right:-30px;
-    top:-1px;
-    font-size:20px;
-    transform-origin:50% -56px;
-  }
-}
-
-@media(prefers-reduced-motion:reduce){
-  .brand-intro strong,
-  .brand-intro strong::before,
-  .brand-intro strong::after{
-    animation:none!important;
-  }
-}
-/* END BLACKCAT HALLOWEEN LOADER 2026 */
 
 
-/* BLACKCAT HALLOWEEN SITE THEME 2026 */
-/* Seasonal color layer. Remove this block and the body class to restore the prior look. */
 
-.bc-editorial.halloween-theme{
+/* BLACKCAT DARK PALETTE — persistent brand colors */
+/* Independent of seasonal decorations. Keep bc-dark-theme active to preserve the production palette. */
+
+.bc-editorial.bc-dark-theme{
   --paper:#040406;
   --ink:#f2eff5;
   --red:#6d467c;
@@ -284,43 +154,43 @@
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .topbar{
+.bc-editorial.bc-dark-theme .topbar{
   background:rgba(4,4,6,.96)!important;
   border-color:#211a29!important;
   color:#f2eff5!important;
   box-shadow:0 8px 30px rgba(0,0,0,.28)!important;
 }
 
-.bc-editorial.halloween-theme .nav-links a,
-.bc-editorial.halloween-theme .brand-copy strong{
+.bc-editorial.bc-dark-theme .nav-links a,
+.bc-editorial.bc-dark-theme .brand-copy strong{
   color:#ece7ef!important;
 }
 
-.bc-editorial.halloween-theme .brand-copy small{
+.bc-editorial.bc-dark-theme .brand-copy small{
   color:#8f8998!important;
 }
 
-.bc-editorial.halloween-theme .topbar .brand-mark{
+.bc-editorial.bc-dark-theme .topbar .brand-mark{
   background:#0c0c10!important;
   border:1px solid #211a29!important;
 }
 
-.bc-editorial.halloween-theme .topbar .wa-pill{
+.bc-editorial.bc-dark-theme .topbar .wa-pill{
   background:#151019!important;
   border-color:#3d2a44!important;
   color:#f0ebf2!important;
 }
 
-.bc-editorial.halloween-theme .topbar .cart-btn{
+.bc-editorial.bc-dark-theme .topbar .cart-btn{
   background:#0c0c10!important;
   border-color:#211a29!important;
 }
 
-.bc-editorial.halloween-theme .topbar .cart-count{
+.bc-editorial.bc-dark-theme .topbar .cart-count{
   background:#3a164f!important;
 }
 
-.bc-editorial.halloween-theme .promo-ticker{
+.bc-editorial.bc-dark-theme .promo-ticker{
   position:relative;
   overflow:hidden;
   background:
@@ -330,252 +200,305 @@
   box-shadow:inset 0 0 28px rgba(58,22,79,.12)!important;
 }
 
-.bc-editorial.halloween-theme .promo-ticker::before,
-.bc-editorial.halloween-theme .promo-ticker::after{
-  content:"🕸";
-  position:absolute;
-  top:50%;
-  z-index:3;
-  transform:translateY(-52%);
-  font-size:18px;
-  opacity:.42;
-  pointer-events:none;
-  filter:grayscale(1) brightness(1.25);
-}
 
-.bc-editorial.halloween-theme .promo-ticker::before{left:10px;}
-.bc-editorial.halloween-theme .promo-ticker::after{right:10px;}
 
-.bc-editorial.halloween-theme .promo-track{
+.bc-editorial.bc-dark-theme .promo-track{
   padding-left:42px!important;
   padding-right:42px!important;
 }
 
-.bc-editorial.halloween-theme .promo-track span{
+.bc-editorial.bc-dark-theme .promo-track span{
   color:#d8cfdd!important;
   text-shadow:0 0 10px rgba(109,70,124,.12);
 }
 
-.bc-editorial.halloween-theme .promo-track span:nth-child(2){
+.bc-editorial.bc-dark-theme .promo-track span:nth-child(2){
   color:#a985b9!important;
   font-weight:800!important;
 }
 
-.bc-editorial.halloween-theme .promo-track span:nth-child(4),
-.bc-editorial.halloween-theme .promo-track span:nth-child(8){
+.bc-editorial.bc-dark-theme .promo-track span:nth-child(4),
+.bc-editorial.bc-dark-theme .promo-track span:nth-child(8){
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .hero{
+.bc-editorial.bc-dark-theme .hero{
   background:#050507!important;
 }
 
-.bc-editorial.halloween-theme .hero .hero-slide{
+.bc-editorial.bc-dark-theme .hero .hero-slide{
   background:#08080b!important;
 }
 
-.bc-editorial.halloween-theme .campaign-violet,
-.bc-editorial.halloween-theme .campaign-ice,
-.bc-editorial.halloween-theme .campaign-orchid{
+.bc-editorial.bc-dark-theme .campaign-violet,
+.bc-editorial.bc-dark-theme .campaign-ice,
+.bc-editorial.bc-dark-theme .campaign-orchid{
   --campaign-bg:#09090d!important;
   --campaign-accent:#6d467c!important;
   background:#09090d!important;
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .campaign-copy,
-.bc-editorial.halloween-theme .campaign-copy *{
+.bc-editorial.bc-dark-theme .campaign-copy,
+.bc-editorial.bc-dark-theme .campaign-copy *{
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .campaign-kicker,
-.bc-editorial.halloween-theme .campaign-material{
+.bc-editorial.bc-dark-theme .campaign-kicker,
+.bc-editorial.bc-dark-theme .campaign-material{
   color:#9d94a4!important;
 }
 
-.bc-editorial.halloween-theme .campaign-cta{
+.bc-editorial.bc-dark-theme .campaign-cta{
   background:#25112e!important;
   border-color:#4a2757!important;
   color:#fff!important;
 }
 
-.bc-editorial.halloween-theme .campaign-catalog{
+.bc-editorial.bc-dark-theme .campaign-catalog{
   color:#9a7aa8!important;
 }
 
-.bc-editorial.halloween-theme .hero .hero-dot.active{
+.bc-editorial.bc-dark-theme .hero .hero-dot.active{
   background:#6d467c!important;
   color:#fff!important;
 }
 
-.bc-editorial.halloween-theme .box-section{
+.bc-editorial.bc-dark-theme .box-section{
   background:linear-gradient(90deg,#0a080d,#17101c,#0a080d)!important;
   color:#fff!important;
   border-top:1px solid #211a29!important;
   border-bottom:1px solid #211a29!important;
 }
 
-.bc-editorial.halloween-theme .box-compact-options button{
+.bc-editorial.bc-dark-theme .box-compact-options button{
   background:#0b0a0e!important;
   border-color:#34243c!important;
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .box-compact-options button[aria-pressed=true]{
+.bc-editorial.bc-dark-theme .box-compact-options button[aria-pressed=true]{
   background:#25112e!important;
   border-color:#4a2757!important;
 }
 
-.bc-editorial.halloween-theme #categorias{
+.bc-editorial.bc-dark-theme #categorias{
   background:#050507!important;
   color:#fff!important;
 }
 
-.bc-editorial.halloween-theme #lineas-especiales,
-.bc-editorial.halloween-theme #catalogo,
-.bc-editorial.halloween-theme .how-section,
-.bc-editorial.halloween-theme .search-band{
+.bc-editorial.bc-dark-theme #lineas-especiales,
+.bc-editorial.bc-dark-theme #catalogo,
+.bc-editorial.bc-dark-theme .how-section,
+.bc-editorial.bc-dark-theme .search-band{
   background:#07070a!important;
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .special-card,
-.bc-editorial.halloween-theme .special-card:first-child{
+.bc-editorial.bc-dark-theme .special-card,
+.bc-editorial.bc-dark-theme .special-card:first-child{
   background:linear-gradient(145deg,#0d0d11,#151019)!important;
   border-color:#211a29!important;
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .special-card strong{
+.bc-editorial.bc-dark-theme .special-card strong{
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .special-card .special-kicker,
-.bc-editorial.halloween-theme .special-card small{
+.bc-editorial.bc-dark-theme .special-card .special-kicker,
+.bc-editorial.bc-dark-theme .special-card small{
   color:#8f8998!important;
 }
 
-.bc-editorial.halloween-theme .search-panel{
+.bc-editorial.bc-dark-theme .search-panel{
   background:linear-gradient(135deg,#0c0c10,#120e15)!important;
   border-color:#211a29!important;
 }
 
-.bc-editorial.halloween-theme .catalog-search{
+.bc-editorial.bc-dark-theme .catalog-search{
   background:transparent!important;
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .catalog-search input{
+.bc-editorial.bc-dark-theme .catalog-search input{
   background:#07070a!important;
   color:#f2eff5!important;
   border:1px solid #28212e!important;
 }
 
-.bc-editorial.halloween-theme .shirt-grid{
+.bc-editorial.bc-dark-theme .shirt-grid{
   background:#17121c!important;
 }
 
-.bc-editorial.halloween-theme .shirt-grid .shirt-card{
+.bc-editorial.bc-dark-theme .shirt-grid .shirt-card{
   background:#0c0c10!important;
   border-color:#211a29!important;
 }
 
-.bc-editorial.halloween-theme .shirt-grid .shirt-card:hover{
+.bc-editorial.bc-dark-theme .shirt-grid .shirt-card:hover{
   border-color:#4a2757!important;
 }
 
-.bc-editorial.halloween-theme .shirt-grid .shirt-body,
-.bc-editorial.halloween-theme .shirt-grid .shirt-body h3,
-.bc-editorial.halloween-theme .shirt-grid .card-commerce strong{
+.bc-editorial.bc-dark-theme .shirt-grid .shirt-body,
+.bc-editorial.bc-dark-theme .shirt-grid .shirt-body h3,
+.bc-editorial.bc-dark-theme .shirt-grid .card-commerce strong{
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .shirt-grid .mini-badge{
+.bc-editorial.bc-dark-theme .shirt-grid .mini-badge{
   color:#8f8998!important;
 }
 
-.bc-editorial.halloween-theme .shirt-grid .shirt-badge{
+.bc-editorial.bc-dark-theme .shirt-grid .shirt-badge{
   background:#3a164f!important;
   color:#fff!important;
 }
 
-.bc-editorial.halloween-theme .card-hover-action{
+.bc-editorial.bc-dark-theme .card-hover-action{
   background:#18101d!important;
   color:#fff!important;
 }
 
-.bc-editorial.halloween-theme .box-builder{
+.bc-editorial.bc-dark-theme .box-builder{
   color:#f2eff5!important;
   border-color:#211a29!important;
 }
 
-.bc-editorial.halloween-theme .box-progress-heading span,
-.bc-editorial.halloween-theme .box-builder p,
-.bc-editorial.halloween-theme .box-builder small{
+.bc-editorial.bc-dark-theme .box-progress-heading span,
+.bc-editorial.bc-dark-theme .box-builder p,
+.bc-editorial.bc-dark-theme .box-builder small{
   color:#8f8998!important;
 }
 
-.bc-editorial.halloween-theme .box-builder button{
+.bc-editorial.bc-dark-theme .box-builder button{
   color:#f2eff5!important;
   border-color:#34243c!important;
 }
 
-.bc-editorial.halloween-theme .box-complete{
+.bc-editorial.bc-dark-theme .box-complete{
   background:#18101d!important;
   border-color:#4a2757!important;
   color:#fff!important;
 }
 
-.bc-editorial.halloween-theme .how-card{
+.bc-editorial.bc-dark-theme .how-card{
   background:#0c0c10!important;
   border-color:#211a29!important;
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .how-card strong{
+.bc-editorial.bc-dark-theme .how-card strong{
   color:#f2eff5!important;
 }
 
-.bc-editorial.halloween-theme .how-card p{
+.bc-editorial.bc-dark-theme .how-card p{
   color:#8f8998!important;
 }
 
-.bc-editorial.halloween-theme .filters button.active{
+.bc-editorial.bc-dark-theme .filters button.active{
   background:#3a164f!important;
   color:#fff!important;
   border-color:#4a2757!important;
 }
 
-.bc-editorial.halloween-theme .site-footer{
+.bc-editorial.bc-dark-theme .site-footer{
   background:#030304!important;
   color:#f2eff5!important;
   border-top:1px solid #18131d!important;
 }
 
-.bc-editorial.halloween-theme .site-footer p,
-.bc-editorial.halloween-theme .footer-bottom small{
+.bc-editorial.bc-dark-theme .site-footer p,
+.bc-editorial.bc-dark-theme .footer-bottom small{
   color:#8f8998!important;
 }
 
-.bc-editorial.halloween-theme .site-footer h2,
-.bc-editorial.halloween-theme .site-footer a{
+.bc-editorial.bc-dark-theme .site-footer h2,
+.bc-editorial.bc-dark-theme .site-footer a{
   color:#ece7ef!important;
 }
 
-.bc-editorial.halloween-theme .footer-bottom{
+.bc-editorial.bc-dark-theme .footer-bottom{
   border-top-color:#211a29!important;
 }
 
 @media(max-width:760px){
-  .bc-editorial.halloween-theme .promo-ticker::before,
-  .bc-editorial.halloween-theme .promo-ticker::after{
-    font-size:15px;
-    opacity:.34;
-  }
 
-  .bc-editorial.halloween-theme .promo-track{
+
+  .bc-editorial.bc-dark-theme .promo-track{
     padding-left:32px!important;
     padding-right:32px!important;
   }
 }
-/* END BLACKCAT HALLOWEEN SITE THEME 2026 */
+/* END BLACKCAT DARK PALETTE */
+
+/* BLACKCAT CHRISTMAS 2026 — removable seasonal accents.
+   Disable christmas-theme and restore ticker/intro copy in index.html.
+   Core colors, interactions, images and checkout remain independent. */
+.bc-editorial.christmas-theme{--bc-frost:#ded9e7;--bc-season-gold:#c9b58b;}
+.christmas-theme .brand-intro{
+  overflow:hidden;
+  isolation:isolate;
+  background:radial-gradient(ellipse at 50% 48%,rgba(74,39,87,.24),transparent 55%),linear-gradient(180deg,#0a090d,#030304)!important;
+}
+.christmas-theme .brand-intro::before{
+  content:"";
+  position:absolute;inset:-48px 0 0;
+  z-index:-1;pointer-events:none;
+  background-image:radial-gradient(circle,rgba(255,255,255,.68) 0 1px,transparent 1.8px),radial-gradient(circle,rgba(222,217,231,.5) 0 1.5px,transparent 2.2px),radial-gradient(circle,rgba(255,255,255,.3) 0 1px,transparent 2px);
+  background-size:83px 97px,139px 163px,57px 71px;
+  background-position:11px 0,40px 28px,20px 50px;
+  opacity:.58;animation:bcChristmasSnow 3s linear infinite;
+}
+.christmas-theme .brand-intro::after{
+  content:"";position:absolute;top:0;left:0;right:0;height:30px;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 3px,rgba(201,181,139,.85) 0 2px,rgba(201,181,139,.18) 3px,transparent 12px) 0 0/42px 28px repeat-x;
+  opacity:.8;
+}
+.christmas-theme .brand-intro strong{position:relative;text-shadow:0 0 22px rgba(109,70,124,.4);}
+.christmas-theme .brand-intro .intro-season{
+  color:var(--bc-season-gold);font:600 .6875rem/1.5 Arial,sans-serif;letter-spacing:.32em;text-align:center;
+}
+.christmas-theme .brand-intro i{background:linear-gradient(90deg,#8f63a6,#ded9e7,#c9b58b);}
+@keyframes bcChristmasSnow{from{transform:translateY(0)}to{transform:translateY(48px)}}
+.bc-editorial.christmas-theme .promo-ticker::before,
+.bc-editorial.christmas-theme .promo-ticker::after{
+  content:"❄";position:absolute;top:50%;z-index:3;transform:translateY(-50%);
+  color:var(--bc-frost);font-size:16px;opacity:.55;pointer-events:none;
+}
+.bc-editorial.christmas-theme .promo-ticker::before{left:10px;}
+.bc-editorial.christmas-theme .promo-ticker::after{right:10px;}
+.bc-editorial.christmas-theme .promo-track span:nth-child(2),
+.bc-editorial.christmas-theme .promo-track span:nth-child(6){color:var(--bc-frost)!important;}
+.bc-editorial.christmas-theme .shirt-grid .shirt-card{
+  box-shadow:inset 0 1px 0 rgba(222,217,231,.11);
+}
+.bc-editorial.christmas-theme .shirt-grid .shirt-card:hover,
+.bc-editorial.christmas-theme .shirt-grid .shirt-card:focus-within{
+  border-color:#8f63a6!important;
+  box-shadow:inset 0 1px 0 rgba(222,217,231,.35);
+}
+.bc-editorial.christmas-theme .special-grid .special-card{
+  box-shadow:inset 0 2px 0 rgba(201,181,139,.25)!important;
+}
+.bc-editorial.christmas-theme .campaign-cta:not(:disabled),
+.bc-editorial.christmas-theme .box-compact-options button[aria-pressed=true]{
+  box-shadow:inset 0 1px 0 rgba(222,217,231,.28);
+}
+.bc-editorial.christmas-theme .campaign-cta:not(:disabled):hover,
+.bc-editorial.christmas-theme .box-compact-options button:not(:disabled):hover,
+.bc-editorial.christmas-theme .card-hover-action:hover{
+  box-shadow:inset 0 0 0 1px rgba(201,181,139,.48);
+}
+.bc-editorial.christmas-theme .site-footer{border-top-color:#4a3e51!important;}
+@media(max-width:760px){
+  .bc-editorial.christmas-theme .promo-ticker::before,
+  .bc-editorial.christmas-theme .promo-ticker::after{font-size:13px;opacity:.4;}
+  .christmas-theme .brand-intro .intro-season{font-size:.625rem;letter-spacing:.24em;}
+}
+@media(prefers-reduced-motion:reduce){
+  .christmas-theme .brand-intro::before{animation:none!important;}
+  .bc-editorial.christmas-theme .promo-ticker::before,
+  .bc-editorial.christmas-theme .promo-ticker::after{display:none;}
+}
+/* END BLACKCAT CHRISTMAS 2026 */
