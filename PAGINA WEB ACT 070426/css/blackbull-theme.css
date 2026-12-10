@@ -914,3 +914,19 @@
  .bc-editorial.christmas-white .modal-media img{object-fit:contain!important;transform:none!important;object-position:center!important;}
  .bc-editorial.christmas-white .modal-actions{padding-bottom:12px;}
 }
+
+/* Christmas editorial typography: preserve commerce, improve hierarchy */
+.bc-editorial.christmas-white{--font-ui:"Inter",Arial,sans-serif;--font-display:"Sora","Inter",Arial,sans-serif;--num-font:"Inter",Arial,sans-serif;}
+.bc-editorial.christmas-white,.bc-editorial.christmas-white button,.bc-editorial.christmas-white input,.bc-editorial.christmas-white select{font-family:var(--font-ui)!important;}
+.bc-editorial.christmas-white .campaign-copy h2,.bc-editorial.christmas-white .section .title,.bc-editorial.christmas-white h1,.bc-editorial.christmas-white .modal-title{font-family:var(--font-display)!important;font-weight:800!important;letter-spacing:-.055em!important;line-height:1.08!important;text-wrap:balance;}
+.bc-editorial.christmas-white .campaign-copy h2{font-size:clamp(2rem,4vw,3.6rem)!important;color:#17251c!important;}
+.bc-editorial.christmas-white .campaign-kicker,.bc-editorial.christmas-white .eyebrow{font-weight:700!important;letter-spacing:.12em!important;}
+.bc-editorial.christmas-white .campaign-offer strong,.bc-editorial.christmas-white .campaign-price,.bc-editorial.christmas-white #modalPrice,.bc-editorial.christmas-white .cart-total strong,.bc-editorial.christmas-white .card-commerce strong{font-family:var(--num-font)!important;font-weight:900!important;letter-spacing:-.045em!important;}
+.bc-editorial.christmas-white .campaign-price{font-size:clamp(2.3rem,5vw,3.8rem)!important;line-height:1.1!important;}
+.bc-editorial.christmas-white .campaign-price small{font-weight:700!important;letter-spacing:0!important;}
+.bc-editorial.christmas-white .campaign-material{font-weight:500!important;line-height:1.55!important;}
+.bc-editorial.christmas-white .campaign-cta,.bc-editorial.christmas-white .btn,.bc-editorial.christmas-white .btn-card,.bc-editorial.christmas-white .box-compact-options button,.bc-editorial.christmas-white .filters button,.bc-editorial.christmas-white .campaign-catalog{font-weight:800!important;letter-spacing:-.015em!important;}
+.bc-editorial.christmas-white .hero .hero-main-image{aspect-ratio:auto!important;height:auto!important;max-height:none!important;width:100%!important;object-fit:contain!important;}
+.bc-editorial.christmas-white .campaign-photo{background:#101010!important;}
+.bc-editorial.christmas-white .campaign-copy{background:#fff!important;}
+@media(max-width:760px){.bc-editorial.christmas-white .campaign-copy h2{font-size:clamp(1.8rem,7vw,2.6rem)!important;}.bc-editorial.christmas-white .campaign-copy{padding:24px!important;}.bc-editorial.christmas-white .campaign-price{font-size:clamp(2.3rem,9vw,3rem)!important;}.bc-editorial.christmas-white .hero .hero-main-image{max-height:none!important;}}
