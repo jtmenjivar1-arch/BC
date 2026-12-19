@@ -66,7 +66,7 @@ function renderBoxBuilder() {
   const excess = count - boxDraft.size;
   host.innerHTML = `<div class="box-progress-heading"><span role="status"><strong>BOX ${boxDraft.size} · ${MONEY.format(price)}</strong> · ${count}/${boxDraft.size} camisas</span><button type="button" id="cancelBox">${boxDraft.editKey ? 'Cancelar edición' : 'Quitar BOX'}</button></div>
     ${excess > 0 ? `<p>Retira ${excess} camisa(s) para usar BOX ${boxDraft.size}.</p>` : ''}
-    ${count ? `<details class="box-selection-details"><summary>Revisar selección</summary><ul>${boxDraft.slots.map((p,i)=>`<li>${escapeHTML(p.title)} · ${escapeHTML(p.size)} · ${escapeHTML(p.color)} <button type="button" data-box-remove="${i}" aria-label="Retirar ${escapeAttr(p.title)}">Retirar</button></li>`).join('')}</ul></details>` : '<small>Agrega camisas Oversize de S a XL desde sus opciones habituales.</small>'}
+    ${count ? `<details class="box-selection-details"><summary>Revisar selección</summary><ul>${boxDraft.slots.map((p,i)=>`<li>${escapeHTML(p.title)} · ${escapeHTML(p.size)} · ${escapeHTML(p.color)} <button type="button" data-box-remove="${i}" aria-label="Retirar ${escapeAttr(p.title)}">Retirar</button></li>`).join('')}</ul></details>` : '<small>Elegí un diseño, seleccioná talla S a XL y color, y agregalo a la BOX. Repetí hasta completarla y abrí el carrito.</small>'}
     ${count === boxDraft.size ? '<button type="button" id="saveBoxSelection">Guardar BOX</button>' : ''}`;
   host.querySelector('#cancelBox').onclick = cancelBox;
   host.querySelector('#saveBoxSelection')?.addEventListener('click', commitBox);
