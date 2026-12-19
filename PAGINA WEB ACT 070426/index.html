@@ -30,7 +30,34 @@ src="https://www.facebook.com/tr?id=1550108226705883&ev=PageView&noscript=1"
   <link rel="stylesheet" href="css/boxes.css?v=precios202609" />
   <link rel="stylesheet" href="css/blackcat-editorial.css?v=20260910" />
   <link rel="stylesheet" href="css/blackbull-theme.css?v=christmas-editorial20261210-v5">
-</head>
+<style>#inicio.xmas{display:block!important;padding:0!important;margin:0 auto!important;height:auto!important;max-width:1440px!important}
+#inicio.xmas #heroSlider,#inicio.xmas .hero-slides,#inicio.xmas article.hero-slide{width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;position:relative!important;padding:0!important;margin:0!important;inset:auto!important;transform:none!important;border:none!important;border-radius:0!important;background:#100f10!important}
+#inicio.xmas .hero-slides{display:grid!important;grid-template-columns:100%!important}
+#inicio.xmas article.hero-slide{grid-area:1/1!important;display:grid!important;grid-template-columns:46% 54%!important;align-items:center!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+#inicio.xmas article.hero-slide.active{visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+#inicio.xmas article:before,#inicio.xmas article:after,#inicio.xmas #heroSlider:after,#inicio.xmas #heroSlider:before{display:none!important}
+#inicio.xmas article img{grid-column:2;grid-row:1;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;position:static!important;transform:none!important;filter:none!important;mask-image:linear-gradient(90deg,transparent,#000 10%);display:block!important}
+#inicio.xmas .xcopy{grid-area:1/1;text-align:left;padding:32px 0 32px 10%;color:white!important;font:500 clamp(14px,1.18vw,18px)/1.5 Arial,sans-serif}
+#inicio.xmas .xcopy small{font:bold 11px Arial;letter-spacing:2px;color:#f2d4ac!important}
+#inicio.xmas .xcopy h2{margin:18px 0 6px!important;color:#fff!important;font:900 clamp(60px,7vw,108px)/1 Inter,Arial,sans-serif!important;letter-spacing:-.065em!important;text-transform:uppercase}
+#inicio.xmas .xcopy h2.xsemi{font-size:clamp(25px,4vw,58px)!important}
+#inicio.xmas .xcopy b{color:#ff9a94!important;text-transform:uppercase;font-weight:800;letter-spacing:.08em}
+#inicio.xmas .xprice{font:800 clamp(36px,4vw,64px)/1.1 Inter,Arial,sans-serif;margin:16px 0;letter-spacing:-.05em}
+#inicio.xmas s{font-size:.52em;color:#c7c1bf!important;letter-spacing:0}
+#inicio.xmas .xcopy p{color:#ede6e3!important;margin:12px 0 22px;font:inherit}
+#inicio.xmas .xcopy :is(a,button){display:inline-block;background:#fff!important;color:#191414!important;font:bold 15px Arial;padding:14px 22px;border:0;border-radius:5px;cursor:pointer;text-decoration:none}
+#inicio.xmas .campaign-navigation{display:flex!important;position:static!important;padding:8px 0 14px!important;justify-content:center;align-items:center;transform:none!important;background:#100f10!important}
+#inicio.xmas .campaign-navigation button{color:white!important;background:#29272a!important;border:0!important}
+#inicio.xmas .campaign-navigation button.active{background:#a1232c!important}
+@media(max-width:760px){
+#inicio.xmas article.hero-slide{grid-template-columns:100%!important;grid-template-rows:auto 1fr!important;align-items:start!important}
+#inicio.xmas article img{grid-area:1/1;mask-image:linear-gradient(#000 90%,transparent)}
+#inicio.xmas .xcopy{grid-area:2/1;padding:10px 14px 14px;text-align:center;font-size:clamp(12px,3.4vw,16px)}
+#inicio.xmas .xcopy h2{font-size:44px!important;margin:8px 0!important}
+#inicio.xmas .xcopy h2.xsemi{font-size:8.5vw!important}
+#inicio.xmas .xprice{margin:7px 0}
+#inicio.xmas .xcopy p{margin:6px 0 12px}
+}</style></head>
 <body class="bc-editorial christmas-theme christmas-white">
   <div id="brandIntro" class="brand-intro" aria-hidden="true"><strong>BLACKCAT</strong><span>STREETWEAR</span><small class="intro-season">CHRISTMAS EDITION</small><i></i></div>
   <script>
@@ -274,10 +301,24 @@ src="https://www.facebook.com/tr?id=1550108226705883&ev=PageView&noscript=1"
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="js/supabase-config.js"></script>
   <script src="js/config.js"></script>
-  <script src="js/pricing.js?v=supabase-sync-v1"></script>
-  <script src="js/app.js?v=supabase-sync-v1"></script>
+  <script src="js/pricing.js?v=nav261219a"></script>
+  <template id="holidayOffers"><article data-holiday class="hero-slide active"><img src="assets/nav-cuatro.webp" alt="4 camisetas Oversize BLACKCAT" fetchpriority="high" width="1448" height="1086"><div class="xcopy"><small>✦ &nbsp; BLACKCAT &nbsp; / &nbsp; NAVIDAD 2026</small><h2 >BOX 4</h2><b>Ahorrá $15</b><div class="xprice"><s>$74.99</s> $59.99</div><p>4 Oversize · S a XL · Estampado a una cara<br>+ 1 diseño de 10×10 cm elegido por BLACKCAT.<br>Pago al ordenar · Envío $4.99 · Total $64.98</p><button type="button" data-box-start="4" disabled>Armar mi BOX 4 ↗</button></div></article>
+<article data-holiday class="hero-slide "><img src="assets/nav-dos.webp" alt="2 camisetas Oversize BLACKCAT" loading="lazy" width="1448" height="1086"><div class="xcopy"><small>✦ &nbsp; BLACKCAT &nbsp; / &nbsp; NAVIDAD 2026</small><h2 >BOX 2</h2><b>10% de descuento</b><div class="xprice"><s>$39.99</s> $35.99</div><p>2 Oversize · S a XL<br>Combiná tus diseños, colores y tallas.<br>Envío $4.99 · Total $40.98</p><button type="button" data-box-start="2" disabled>Armar mi BOX 2 ↗</button></div></article>
+<article data-holiday class="hero-slide "><img src="assets/nav-semi.webp" alt="Colección de semibordados de anime" loading="lazy" width="1448" height="1086"><div class="xcopy"><small>✦ &nbsp; BLACKCAT &nbsp; / &nbsp; NAVIDAD 2026</small><h2 class="xsemi">Semibordados</h2><b>25 diseños de anime</b><div class="xprice">$15.99</div><p>Precio por camiseta Oversize · S a XL<br>Elegí tu diseño del 01 al 25 y pedilo por WhatsApp.</p><a href="https://api.whatsapp.com/send?phone=50361900185&text=Hola%20BLACKCAT%2C%20quiero%20ver%20los%2025%20semibordados%20de%20%2415.99" target="_blank" rel="noopener">Ver diseños por WhatsApp ↗</a></div></article></template>
+  <script>
+  if(window.BCPricing?.christmas()){
+    document.querySelector('#inicio').classList.add('xmas');
+    document.querySelector('.hero-slides').replaceChildren(document.querySelector('#holidayOffers').content.cloneNode(true));
+    document.querySelectorAll('.hero-dot').forEach((el,i)=>el.setAttribute('aria-label',['BOX 4','BOX 2','Semibordados'][i]));
+    document.querySelectorAll('.box-compact-options button span').forEach((el,i)=>el.textContent=['$35.99','$55.99','$59.99'][i]);
+    document.querySelector('#boxes .eyebrow').textContent='NAVIDAD · ELEGÍ TU BOX';
+    document.querySelector('#boxes p').textContent='Envío $4.99 por pedido. BOX 3 y BOX 4 con pago al ordenar.';
+    document.querySelectorAll('.promo-track span').forEach((el,i)=>el.textContent=['✦ PROMOS NAVIDEÑAS','BOX 2 · 10% MENOS','BOX 4 · AHORRÁ $15','Envío BOX $4.99'][i%4]);
+  }
+  </script>
+  <script src="js/app.js?v=nav261219a"></script>
   <script src="js/boxes.js?v=precios202609c"></script>
   <script src="js/editorial-motion.js?v=precios202609c"></script>
-  <script src="js/commerce-sync.js?v=supabase-sync-v1"></script>
+  <script src="js/commerce-sync.js?v=nav261219a"></script>
 </body>
 </html>

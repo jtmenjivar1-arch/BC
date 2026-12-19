@@ -2025,10 +2025,11 @@ function buildWhatsAppMessage(items) {
     ...lines,
     '',
     `Subtotal: ${MONEY.format(totals.subtotal)}`,
+    ...(BCPricing.christmas()&&items.some(i=>Number(i.boxSize)===4)?['BOX 4 · Una cara por prenda + un diseño 10×10 cm a elección de BLACKCAT por BOX 4.']:[]),
     `Envío: ${totals.shipping ? MONEY.format(totals.shipping) : 'Gratis'}`,
     `Total: ${MONEY.format(totals.total)}`,
     '',
-    'Confirmar método de pago: transferencia bancaria o efectivo contra entrega.',
+    BCPricing.prepay(items)?'Pago al ordenar por transferencia bancaria. Sin contra entrega.':'Confirmar método de pago: transferencia bancaria o efectivo contra entrega.',
   ].join('\n');
 }
 
@@ -2181,7 +2182,7 @@ async function openCheckoutOptions(items) {
           <div>Subtotal: <strong>${MONEY.format(totals.subtotal)}</strong></div>
           <div>Envío: <strong>${totals.shipping ? MONEY.format(totals.shipping) : 'Gratis'}</strong></div>
           <h3 style="margin:4px 0;">Total: ${MONEY.format(totals.total)}</h3>
-          <small style="color:#ddd;">${escapeHTML(BCPricing.shippingText())}</small>
+          <small style="color:#ddd;">${escapeHTML(BCPricing.promoOrder(items)?'Envío BOX $4.99 por pedido': 'Envío según el subtotal del carrito')}</small>
         </div>
 
         <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px;margin:14px 0;">
@@ -2221,7 +2222,7 @@ async function openCheckoutOptions(items) {
         </div>
 
         <button id="bcWhatsappBtn" style="width:100%;padding:13px;border:none;border-radius:8px;background:#25D366;color:white;font-size:16px;margin-bottom:10px;cursor:pointer;">
-          🟢 Comprar por WhatsApp
+          ${BCPricing.prepay(items)?'Transferencia por WhatsApp':'🟢 Comprar por WhatsApp'}
         </button>
 
         <button id="bcCardBtn" style="width:100%;padding:13px;border:none;border-radius:8px;background:#7b2ff7;color:white;font-size:16px;cursor:pointer;">
@@ -2261,7 +2262,7 @@ async function openCheckoutOptions(items) {
     const customer = getCheckoutCustomerData(true);
     if (!customer) return;
 
-    const cardMessage = message.replace('Confirmar método de pago: transferencia bancaria o efectivo contra entrega.', 'Método de pago: tarjeta mediante Wompi. Pendiente de aprobación.');
+    const cardMessage = message.replace('Pago al ordenar por transferencia bancaria. Sin contra entrega.', 'Método de pago: tarjeta mediante Wompi. Pendiente de aprobación.').replace('Confirmar método de pago: transferencia bancaria o efectivo contra entrega.', 'Método de pago: tarjeta mediante Wompi. Pendiente de aprobación.');
     const finalMessage = `${cardMessage}\n\n${buildCustomerDetailsText(customer)}`;
     await payWithWompi(items, finalMessage, customer);
   };

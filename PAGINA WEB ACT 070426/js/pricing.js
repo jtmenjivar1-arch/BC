@@ -6,6 +6,9 @@
  const sizes=['S','M','L','XL'];
  let catalog=new Map(),config=null;
  const boxes={};
+ const christmas=()=>Date.now()<Date.parse('2026-12-26T08:00:00-06:00');
+ const promoOrder=items=>christmas()&&items.some(i=>i.boxSize);
+ const prepay=items=>christmas()&&items.some(i=>[3,4].includes(Number(i.boxSize)));
  function money(v){const n=Number(v);if(v===null||v===undefined||v===''||!Number.isFinite(n)||n<=0)return null;return Math.round(n*100);}
  function category(p){const s=String(p.category||'').toLowerCase();if(/hoodie|sudadera/.test(s))return 'hoodies';if(/extra|termo|tote|accesorio|producto_fijo/.test(s))return 'extras';return 'catalog';}
  function types(p){
@@ -35,7 +38,7 @@
   const c=settings?.commerce_config||settings?.commerceConfig;
   config=null;Object.keys(boxes).forEach(k=>delete boxes[k]);
   if(!c||!c.boxes||![2,3,4].every(n=>Number.isInteger(c.boxes[n])&&c.boxes[n]>0)||!Number.isInteger(c.shipping)||c.shipping<0||!Number.isInteger(c.freeAbove)||c.freeAbove<0) return false;
-  config={...c};Object.assign(boxes,c.boxes);return true;
+  config={...c};Object.assign(boxes,christmas()?{2:3599,3:5599,4:5999}:c.boxes);return true;
  }
  function quantity(v){const n=Number(v);if(!Number.isInteger(n)||n<1||n>100)throw Error('Cantidad inválida.');return n;}
  function productFor(item){const p=catalog.get(String(item.id));if(!p||p.active===false||p.activo===false)throw Error('Un producto ya no está disponible. Actualiza tu carrito.');return p;}
@@ -54,8 +57,8 @@
   const p=productFor(item);validVariant(p,item);
   const cents=fixedPrice(p,item.type,item.size);if(cents===null)throw Error('El producto no tiene precio configurado.');return cents;
  }
- function totals(items=[]){if(!config)throw Error('La configuración de precios no está disponible.');if(!Array.isArray(items)||items.length>100)throw Error('Carrito inválido.');const cents=items.reduce((s,i)=>s+unitCents(i)*quantity(i.qty),0);const shipping=items.length&&cents<=config.freeAbove?config.shipping:0;return {subtotal:cents/100,shipping:shipping/100,total:(cents+shipping)/100};}
+ function totals(items=[]){if(!config)throw Error('La configuración de precios no está disponible.');if(!Array.isArray(items)||items.length>100)throw Error('Carrito inválido.');const cents=items.reduce((s,i)=>s+unitCents(i)*quantity(i.qty),0);const shipping=promoOrder(items)?499:items.length&&cents<=config.freeAbove?config.shipping:0;return {subtotal:cents/100,shipping:shipping/100,total:(cents+shipping)/100};}
  function quote(items){if(!Array.isArray(items)||items.length>100)throw Error('Carrito vacío o inválido.');return items.map(i=>{const price=unitCents(i)/100;const p=i.boxSize?productFor(i.contents[0]):productFor(i);return {...i,qty:quantity(i.qty),id:p.id,title:i.boxSize?`BOX ${i.boxSize} · ${i.boxSize} Oversize`:p.title,unitPrice:price,contents:i.boxSize?i.contents.map(part=>({...part,title:productFor(part).title})):undefined};});}
  function count(items){return items.reduce((s,i)=>s+quantity(i.qty)*(i.boxSize||1),0);}
- return {boxes,sizes,configure,fixedPrice,isPremium,isTote,unitCents,totals,quote,count,types,ready:()=>Boolean(config),shippingText:()=>config?`Envío $${(config.shipping/100).toFixed(2)} · GRATIS en compras mayores de $${(config.freeAbove/100).toFixed(2)}`:'Consultando envío…'};
+ return {christmas,promoOrder,prepay,boxes,sizes,configure,fixedPrice,isPremium,isTote,unitCents,totals,quote,count,types,ready:()=>Boolean(config),shippingText:()=>config?christmas()?'BOX navideñas · Envío $4.99 por pedido':`Envío $${(config.shipping/100).toFixed(2)} · GRATIS en compras mayores de $${(config.freeAbove/100).toFixed(2)}`:'Consultando envío…'};
 });

@@ -5,7 +5,7 @@ function syncCommerceText(){
  document.querySelectorAll('[data-box-start]').forEach(b=>{
   const price=BCPricing.boxes[b.dataset.boxStart]/100;
   const compact=b.querySelector('span');if(b.closest('.box-compact-options')&&compact)compact.textContent=MONEY.format(price);
-  const slide=b.closest('.hero-slide');if(slide){
+  const slide=b.closest('.hero-slide');if(slide && !slide.hasAttribute('data-holiday')){
    slide.querySelector('.campaign-price').textContent=MONEY.format(price);
    const note=document.createElement('small');note.textContent=price*100>BC.settings.commerceConfig.freeAbove?' Envío gratis':' + envío';slide.querySelector('.campaign-price').append(note);
    const custom=BC.settings.commerceConfig.slides?.[b.dataset.boxStart];
